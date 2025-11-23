@@ -15,8 +15,35 @@ const instrumentSerif = Instrument_Serif({
 })
 
 export const metadata: Metadata = {
-  title: "chutte.dev",
-  description: "Just a chill space for now.",
+  metadataBase: new URL("https://chutte.dev"),
+  title: {
+    default: "chutte.dev",
+    template: "%s | chutte.dev",
+  },
+  description: "Just a chill space for now. The digital playground of Supun Sathsara (Chutte).",
+  keywords: ["Supun Sathsara", "Chutte", "Software Engineer", "Creative Developer", "Portfolio", "Web Development"],
+  authors: [{ name: "Supun Sathsara", url: "https://supunsathsara.com" }],
+  creator: "Supun Sathsara",
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    type: "website",
+    locale: "en_US",
+    url: "https://chutte.dev",
+    title: "chutte.dev",
+    description: "Just a chill space for now. The digital playground of Supun Sathsara (Chutte).",
+    siteName: "chutte.dev",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "chutte.dev",
+    description: "Just a chill space for now. The digital playground of Supun Sathsara (Chutte).",
+    creator: "@supunsathsara",
+  },
+  icons: {
+    icon: "/favicon.ico",
+  },
 }
 
 export default function RootLayout({

@@ -67,6 +67,7 @@ export function TypingIntro() {
   return (
     <div
       className={`${instrumentSerif.className} text-white text-center max-w-3xl mx-auto px-6 min-h-48 flex items-center justify-center`}
+      aria-live="polite"
     >
       {showLogo && (
         <div className="animate-fade-in">
@@ -75,9 +76,9 @@ export function TypingIntro() {
           </h1>
         </div>
       )}
-      
+
       {showIntro && (
-        <div className={`transition-opacity duration-400 ${fadeOut ? 'opacity-0' : 'opacity-100'}`}>
+        <div className={`transition-opacity duration-700 ease-in-out ${fadeOut ? 'opacity-0' : 'opacity-100'}`}>
           <p className="text-3xl md:text-4xl font-normal tracking-tight leading-relaxed">
             {lines[currentLineIndex]}
           </p>
@@ -85,11 +86,11 @@ export function TypingIntro() {
       )}
 
       {showFinalLogo && (
-        <div className="animate-fade-in">
-          <Image 
-            src="/logo.png" 
-            alt="Chutte.dev" 
-            width={300} 
+        <div className="animate-fade-in duration-1000">
+          <Image
+            src="/logo.png"
+            alt="Chutte.dev Logo"
+            width={300}
             height={300}
             className="w-full max-w-md opacity-90"
             priority
